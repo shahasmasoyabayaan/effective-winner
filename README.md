@@ -1,2 +1,2 @@
 # effective-winner
-Gshsbxys hshabsgshs
+ta gsks vsfst
